@@ -1,9 +1,7 @@
-## Virtual Box cli
-
 * [vboxmanage list vms](#wiki-vboxmanage-list-vms)
 
 ---
-### vboxmanage list vms
+## vboxmanage list vms
 ```
 $ vboxmanage list vms
 "Ubuntu" {e2848d70-b164-4ed8-afc2-a3e39e82c51c}
