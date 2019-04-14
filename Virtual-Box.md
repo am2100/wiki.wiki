@@ -1,5 +1,7 @@
 * [vboxmanage list vms](#wiki-vboxmanage-list-vms)
 * [vboxmanage clonevm](#wiki-vboxmanage-clonevm)
+* [vboxmanage export](#wiki-vboxmanage-export)
+* [vboxmanage import](#wiki-vboxmanage-import)
 
 ---
 ## vboxmanage list vms
