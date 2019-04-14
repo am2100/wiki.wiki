@@ -16,14 +16,14 @@ Clone "Ubuntu-18.04-template" vm and name new vm "my-ubuntu"
 $ vboxmanage clonevm --register Ubuntu-18.04-template --name my-ubuntu
 ```
 
-## vboxmanage export website
+## vboxmanage export 
 Export a local vm for use on another computer
 ```
 $ vboxmanage export my-ubuntu -o my-ubuntu.ova
 ```
 
 ## vboxmanage import
-Import an exported vm into Virtualbox on a different machine.
+Import an exported vm into Virtualbox on a different machine
 ```
 $ vboxmanage import my-ubuntu.ova
 ```
